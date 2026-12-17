@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; connect-src %%CONNECT%%; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#11142b"><meta name="referrer" content="no-referrer">
+<title>Извод · Три истории</title><link rel="icon" href="data:image/svg+xml,%%ICON%%">
+<style>%%CSS%%</style></head>
+<body><canvas id="sky" aria-hidden="true"></canvas>
+<header><button id="logo" data-go="world">Извод</button><nav aria-label="Разделы"></nav>
+<button id="info" data-go="about" aria-label="Об издании"></button></header>
+<main id="main" tabindex="-1"></main>
+<dialog aria-labelledby="modalName"><div class="top"><h2 id="modalName"></h2><button data-go="close" aria-label="Закрыть" id="close"></button></div><section id="inside"></section></dialog>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<div id="toast" role="status"></div>
+<script>const DEMO=%%DATA%%;
+%%JS%%
+</script></body></html>

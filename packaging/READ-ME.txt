@@ -1,0 +1,10 @@
+ИЗВОД   /   Три истории   /   v0.1.0
+Распакуйте архив. Откройте Start.html в современном браузере.
+На macOS также есть Start-Mac.command. Если запуск команды недоступен, откройте сам файл Start.html.
+Установщики, Python, учётная запись и интернет для чтения не нужны.
+
+Выберите историю и нажмите «Сравнить». Смените правый эпизод. Нажмите «В тетрадь» и сохраните вывод. Скачайте JSON до очистки профиля. У демо отдельный формат данных.
+Для поиска в девяти сценах используйте «Найти». Ворон в автономной версии ищет слова, а в режиме с локальным сервером может отбирать цитаты с помощью Qwen.
+Все рассказы созданы как учебные примеры. Указанные места условны. Источник геометрии глобуса — Natural Earth. Шрифт Pixelify Sans распространяется с прилагаемой лицензией.
+
+EN · Extract this archive and open Start.html in a current desktop browser. The nine Russian examples and their map pins are illustrative. No installation or network connection required. Use the notebook's JSON export to move notes between browser profiles.
